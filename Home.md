@@ -1,5 +1,1 @@
-Welcome to the Wiki for the Richardson Lab fMRI Analysis Pipeline - as run on Ebby!
-
-fMRI analyses in our lab are run on the EBC server (for projects that use TEBC data) and on Ebby (for all other projects).
-
-Our lab scripts were adapted from the [Saxelab fMRI analysis pipeline](https://github.mit.edu/Saxelab/fmri_analysis) by Dr Melissa Thye; Naiti Bhatt then further adapted scripts to run on Ebby.
+The lab maintains one wiki to document how to use our fMRI pipeline, which is linked to the main fmri-analysis repository. You can access it [here](https://github.com/hrichardsonlab/fmri-analysis/wiki).
